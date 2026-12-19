@@ -1,0 +1,16 @@
+WorldMap 0.3  |  Minecraft Java 1.21.1  |  Windows + Python 3.12 x64
+
+1. Extraire tous les fichiers dans un dossier accessible en écriture. Installer Python 3.12 x64 avec Tcl/Tk, pip et le lanceur py. Double-cliquer sur Lancer.cmd. Une connexion internet est nécessaire au premier démarrage pour installer les dépendances dans .venv.
+2. Choisir une copie stable du dossier region de la dimension, ou un fichier .mca pour un test. Utiliser uniquement des mondes dont on dispose avec autorisation. Choisir un dossier de destination séparé, puis les formats. Commencer avec deux processus et cliquer sur Générer. Consulter journal.txt à la fin.
+3. Pour reprendre une ancienne base DistantHorizons.sqlite, sélectionner Réparer DH… et choisir une sauvegarde après fermeture complète de Minecraft. Ce mode traite uniquement DH. Il recalcule les ombres simplifiées et les huit niveaux éloignés à partir du niveau 0. Les zones existant uniquement aux niveaux supérieurs ainsi que les données annexes comme les balises ne sont pas reprises. Pour retrouver les lumières artificielles stockées dans BlockLight, repartir des .mca.
+4. Utiliser un profil de test. Rejoindre la bonne dimension puis fermer le jeu. Sauvegarder les dossiers des deux mods hors du profil avant tout changement. Ne jamais remplacer la seule copie d’une carte.
+
+Xaero’s World Map 1.47.0
+Copier les fichiers ZIP de Xaero sans les décompresser dans le dossier de carte de surface actif sous xaero/world-map/. En multijoueur, repérer le serveur puis la dimension et le dossier mw$ correspondant. Ne pas mélanger les anciennes tuiles avec le nouvel export. Ne pas toucher aux points de téléportation ou aux cartes souterraines.
+
+Distant Horizons 3.4.1
+« Diagnostic DH… » permet de repérer les bases sous Distant_Horizons_server_data. Fermer le jeu et mettre de côté ensemble la base existante et ses éventuels fichiers -wal, -shm et -journal. En cas de transaction en attente, ne rien supprimer. Utiliser une sauvegarde fermée proprement. Copier uniquement le nouveau DistantHorizons.sqlite dans le dossier de la dimension. Ne pas installer Niveau0.sqlite ni un fichier .part. Pour revenir en arrière, quitter le jeu et restaurer toute la sauvegarde.
+
+La carte Xaero couvre la surface. Les ombres et le relief lointain restent approximatifs. Les zones absentes du monde ne sont pas générées. Les chunks .mcc externes, la compression LZ4 et les anciens formats ne sont pas pris en charge. La pause laisse finir les opérations en cours. Un arrêt ne permet pas de reprendre après fermeture.
+
+Ce projet indépendant ne contient aucun mod ni monde de jeu. Le logiciel crée sa base vide sur votre ordinateur à partir de schema.sql. Les exports contiennent le terrain et doivent rester privés si vous ne souhaitez pas partager votre monde.

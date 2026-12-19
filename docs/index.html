@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorldMap 0.3 • Cartes et reliefs pour Minecraft Java</title>
+<meta name="description" content="Convertissez les régions Minecraft Java 1.21.1 en cartes de surface Xaero et en reliefs Distant Horizons. Outil local pour Windows.">
+<link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="site.css">
+</head><body>
+<div class="night" id="haut">
+<svg class="topo" aria-hidden="true" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice"><defs><path id="curve" d="M-50 600Q95 605 130 525T275 456Q430 448 420 340T600 230Q754 242 815 120T1040 -80M450 1060Q430 889 675 840T850 685Q820 580 1010 525T1250 360Q1270 266 1510 222"/></defs><g id="lines"></g></svg>
+<header class="wrap"><a class="brand" href="#haut"><img src="assets/logo.svg" width="35" height="35" alt="">WorldMap</a>
+<nav><a href="#formats">Fonctions</a><a href="#galerie">Galerie</a><a href="#installation">Installation</a><a href="#versions">Versions</a></nav>
+<a class="small" href="WorldMap-0.3.zip" download>Télécharger <span aria-hidden="true">↓</span></a></header>
+<main class="wrap hero">
+<section class="intro">
+<div class="tag"><i></i> MINECRAFT JAVA 1.21.1</div>
+<h1>Votre monde,<br><em>à perte de vue.</em></h1>
+<p>Transformez vos régions Minecraft en carte Xaero et en reliefs Distant Horizons, sans parcourir le monde en jeu.</p>
+<div class="actions"><a class="download" href="WorldMap-0.3.zip" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-6-6 6 6 6-6M3 16v5h18v-5"/></svg>Télécharger la v0.3</a><a href="#installation">Guide d’installation <span aria-hidden="true">↓</span></a></div>
+<div class="meta">Windows <b>·</b> Python 3.12 <b>·</b> Conversion locale</div>
+</section>
+<figure>
+<div class="scope">
+<svg class="dial" aria-hidden="true" viewBox="0 0 500 500"><circle cx="250" cy="250" r="220"/><circle cx="250" cy="250" r="231" stroke-width="7" stroke-dasharray="1 9.08"/><circle cx="250" cy="250" r="231" stroke-width="15" stroke-dasharray="1.5 58.977"/>
+<path fill="#bef37d" stroke="none" d="M250 20l-6 16 6-4 6 4Z"/>
+<g stroke="none" fill="#cfdfcd" text-anchor="middle" font-family="monospace" font-size="13"><text x="250" y="15">N</text><text x="250" y="495">S</text><text x="9" y="255">O</text><text x="491" y="255">E</text></g></svg>
+<div class="scene"><img id="carte" src="assets/xaero.jpg" alt="Carte Xaero de Bozak45 avec les îles enneigées au nord et le volcan au sud-est.">
+<img id="relief" src="assets/survol.jpg" hidden alt="Vue aérienne de l’archipel de Bozak45 à travers les nuages."></div>
+</div>
+<figcaption><div class="switch" aria-label="Vue de la carte" role="group"><button aria-pressed="true" data-view="carte">Carte Xaero</button><button aria-pressed="false" data-view="relief">Vue aérienne</button></div><div id="caption" aria-live="polite">Xaero’s World Map · © Bozak45</div></figcaption>
+</figure>
+</main></div>
+<div class="wrap">
+<section id="formats" class="block">
+<div class="tag">01 &nbsp; / &nbsp; CONVERSION</div>
+<h2>Un dossier, deux vues</h2>
+<div class="cols">
+<article><div class="icon mini"><img width="36" height="42" src="assets/miniature.jpg" alt="Miniature de l’export Xaero de Bozak45"></div>
+<h3>Xaero’s World Map</h3><p>Générez la carte de surface des chunks déjà présents dans les fichiers <code>.mca</code>. Les tuiles conservent le relief et les biomes.</p><div class="spec">Version 1.47.0 &nbsp; / &nbsp; Tuiles ZIP</div></article>
+<article><div class="icon"><svg viewBox="0 0 28 28"><path d="M2 23 14 3l12 20ZM9 12l4 2 3-3 4 2"/></svg></div>
+<h3>Distant Horizons</h3><p>Préparez neuf niveaux de détail pour le terrain lointain. La version 0.3 corrige aussi les ombres trop sombres des anciens exports.</p><div class="spec">Version 3.4.1 &nbsp; / &nbsp; Base SQLite</div></article>
+</div>
+</section>
+<section class="block" id="galerie">
+<div class="tag">GALERIE &nbsp; / &nbsp; MINECRAFT JAVA</div>
+<h2>Le monde de Bozak45</h2>
+<div class="views">
+<img src="assets/cite.jpg" width="560" height="315" loading="lazy" alt="La cité fortifiée et son moulin entre les sapins. Carte de Bozak45.">
+<img src="assets/port.jpg" width="560" height="315" loading="lazy" alt="Le port et ses quais au pied des montagnes. Carte de Bozak45.">
+<img src="assets/forets.jpg" width="560" height="315" loading="lazy" alt="Les forêts de conifères au-dessus de la vallée. Carte de Bozak45.">
+<img src="assets/volcan.jpg" width="560" height="315" loading="lazy" alt="Le volcan et la rive sous la neige. Carte de Bozak45.">
+<img src="assets/vallee.jpg" width="560" height="315" loading="lazy" alt="La vallée, un paysage de montagne traversé par une rivière. Carte de Bozak45.">
+<img src="assets/marais.jpg" width="560" height="315" loading="lazy" alt="Les marais, une forêt au bord de l’eau. Carte de Bozak45.">
+</div>
+<p class="credit">Carte et captures de jeu par <a href="https://github.com/Bozak45" rel="noreferrer">@Bozak45</a>. Les vues de la vallée et des marais datent d’avant la correction des ombres. Le monde reste privé.</p>
+</section>
+<section class="block guide" id="installation"><div>
+<div class="tag">02 &nbsp; / &nbsp; INSTALLATION</div><h2>Premier export</h2>
+<p>Pour commencer, testez une seule région avec une copie de votre monde. Fermez Minecraft avant de manipuler ses données.</p>
+<a class="download" href="WorldMap-0.3.zip" download>Télécharger pour Windows ↓</a></div>
+<ol><li><h3>Préparer Python</h3><p>Installez <a href="https://www.python.org/downloads/windows/">Python 3.12 x64</a> avec Tcl/Tk, pip et le lanceur <code>py</code>. Vous pouvez aussi utiliser PowerShell.</p>
+<pre><code>winget install -e --id Python.Python.3.12</code></pre></li>
+<li><h3>Lancer WorldMap</h3><p>Extrayez le ZIP et ouvrez <code>Lancer.cmd</code>. La première ouverture nécessite Internet pour installer les dépendances. Les conversions se font ensuite sur votre PC.</p></li>
+<li><h3>Choisir la source</h3><p>Sélectionnez un dossier <code>region</code> ou un fichier <code>.mca</code>, une destination et les formats souhaités. Commencez avec deux processus, puis cliquez sur <strong>Générer</strong>.</p></li>
+<li><h3>Importer le résultat</h3><p>Utilisez un profil de test. Sauvegardez les dossiers des mods avant de remplacer quoi que ce soit. Suivez les instructions ci-dessous selon le format choisi.</p></li></ol></section>
+<section class="block" id="aide"><div class="tag">03 &nbsp; / &nbsp; UTILISATION</div><h2>Importer ou réparer</h2>
+<details><summary>Mes fichiers de jeu restent-ils sur mon PC ?</summary><p>Le convertisseur travaille dans les dossiers que vous choisissez. Il n’envoie pas votre monde au site. Les aperçus montrent le monde privé de Bozak45 en résolution réduite. Les fichiers de ce monde ne sont pas distribués. Les cartes exportées et les journaux peuvent révéler des informations sur votre monde. Conservez-les dans un dossier privé.</p></details>
+<details><summary>Où placer les tuiles Xaero ?</summary><p>Dans le profil de test, rejoignez le serveur et la dimension voulue, puis quittez le jeu. Sous <code>xaero/world-map/</code>, repérez le dossier du serveur, de la dimension et de la carte active (<code>mw$…</code>). Mettez les anciennes tuiles de surface de côté. Copiez les ZIP du dossier <code>Xaero</code> sans les extraire. Conservez les points de repère et les cartes souterraines.</p></details>
+<details><summary>Comment installer la base Distant Horizons ?</summary><p>Repérez la dimension active dans <code>Distant_Horizons_server_data</code> avec <strong>Diagnostic DH…</strong>. Jeu fermé, sauvegardez le dossier complet hors du profil. Mettez l’ancienne base et ses éventuels fichiers <code>-wal</code>, <code>-shm</code> et <code>-journal</code> de côté ensemble. Installez uniquement le nouveau <code>DistantHorizons.sqlite</code>. Pour revenir en arrière, restaurez la sauvegarde complète.</p></details>
+<details><summary>Comment corriger les ombres d’un ancien export ?</summary><p>Choisissez <strong>Réparer DH…</strong>, une copie stable du fichier <code>DistantHorizons.sqlite</code>, puis une destination. Cliquez sur <strong>Générer</strong>. Le logiciel corrige l’éclairage simplifié et reconstruit les niveaux 1 à 8 à partir du niveau 0. Les zones sans niveau 0 et les données annexes comme les balises ne sont pas reprises. Pour retrouver les lumières artificielles absentes de la base, utilisez les régions d’origine.</p></details>
+<details><summary>Quelles sont les limites ?</summary><p>WorldMap lit les régions Anvil modernes déjà créées, en zlib, gzip ou sans compression. Les chunks externes <code>.mcc</code>, LZ4 et les anciens formats ne sont pas pris en charge. La lumière et les détails lointains sont approximatifs. Les tests de la version 0.3 portent sur les données exportées. Le rendu peut varier avec les shaders et les réglages du jeu.</p></details>
+</section>
+<section class="block" id="versions"><div class="tag">04 &nbsp; / &nbsp; HISTORIQUE</div><h2>Versions</h2>
+<div class="release"><strong>0.3</strong><p>Éclairage latéral sous les arbres et lecture de la lumière artificielle enregistrée dans les régions.</p></div>
+<div class="release"><strong>0.2.1</strong><p>Prise en charge des bases contenant déjà des niveaux éloignés.</p></div>
+<div class="release"><strong>0.2</strong><p>Reconstruction des huit niveaux éloignés et diagnostic des caches.</p></div>
+<div class="release"><strong>0.1</strong><p>Premiers exports Xaero et Distant Horizons depuis les fichiers de région.</p></div></section>
+<footer><span>Projet indépendant, sans affiliation avec Mojang, Microsoft ou les auteurs des mods.</span><a href="#haut">Haut de page ↑</a></footer>
+</div>
+<script>
+for(let i=-16;i<17;i++){let line=document.createElementNS('http://www.w3.org/2000/svg','use');line.setAttribute('href','#curve');line.setAttribute('transform','translate('+(-i*11)+' '+(i*14)+')');document.getElementById('lines').appendChild(line)}
+</script>
+<script src="demo.js"></script>
+</body></html>
